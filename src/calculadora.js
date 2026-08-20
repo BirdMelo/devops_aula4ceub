@@ -10,3 +10,4 @@ module.exports = {
   somar,
   subtrair
 };
+t = 0;
